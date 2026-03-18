@@ -1,0 +1,11 @@
+services:
+  aapl-10k-qa:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: aapl-10k-qa
+    ports:
+      - "8501:8501"
+    environment:
+      STREAMLIT_SERVER_HEADLESS: "true"
+    restart: unless-stopped

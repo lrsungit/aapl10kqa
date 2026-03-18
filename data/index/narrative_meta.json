@@ -1,0 +1,14 @@
+{
+  "document_count": 30,
+  "chunk_count": 1633,
+  "chunk_size": 1200,
+  "chunk_overlap": 200,
+  "has_embeddings": true,
+  "sections": [
+    "Item 1 Business",
+    "Item 1A Risk Factors",
+    "Item 3 Legal Proceedings",
+    "Item 7 Management’s Discussion and Analysis of Financial Condition and Results of Operations (MD&A)",
+    "Item 8 Financial Statements and Supplementary Data"
+  ]
+}

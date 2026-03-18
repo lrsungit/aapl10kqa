@@ -1,0 +1,5 @@
+# Offline embedding build
+sentence-transformers
+
+# Data cleaning script
+pandas

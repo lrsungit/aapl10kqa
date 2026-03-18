@@ -1,0 +1,5 @@
+# UI
+streamlit
+
+# Index loading / saving
+numpy
